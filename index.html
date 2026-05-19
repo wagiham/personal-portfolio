@@ -1,0 +1,576 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Wagiha Mariam | Portfolio</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@300;400;500&family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Inter:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+  />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body class="no-scroll">
+  <div id="cursorGlow" class="cursor-glow"></div>
+
+  <section id="intro" class="intro">
+    <button class="skip-intro" id="skipIntro">skip intro</button>
+
+    <div class="intro-stage">
+      <div class="intro-topline">
+        <span class="status-dot"></span>
+        <p>loading creative system / 07 fragments found</p>
+      </div>
+
+      <div class="name-system">
+        <div class="orbit-ring"></div>
+        <div class="orbit-ring second"></div>
+
+        <div class="floating-chip chip-1">design</div>
+        <div class="floating-chip chip-2">code</div>
+        <div class="floating-chip chip-3">research</div>
+        <div class="floating-chip chip-4">story</div>
+
+        <div class="spark one"></div>
+        <div class="spark two"></div>
+        <div class="spark three"></div>
+
+        <h1 id="animatedName" class="name-lockup"></h1>
+
+        <div class="cursor-line"></div>
+      </div>
+
+      <p class="intro-bottom">
+        designer + developer working across <span>interfaces</span>,
+        <span>systems</span>, and small strange questions.
+      </p>
+    </div>
+  </section>
+
+  <main id="site" class="site hidden">
+    <div class="doodle-layer" id="doodleLayer" aria-hidden="true">
+      <button class="doodle doodle-1" data-note="I like making interfaces feel less intimidating.">✦</button>
+      <button class="doodle doodle-2" data-note="Tiny systems, big feelings.">◌</button>
+      <button class="doodle doodle-3" data-note="Currently thinking about trust, maps, and accessibility.">⤷</button>
+      <button class="doodle doodle-4" data-note="Research note: the smallest UI detail can reduce uncertainty.">✶</button>
+      <button class="doodle doodle-5" data-note="Satellite brain activated.">◍</button>
+      <button class="doodle doodle-6" data-note="Design is translation.">⌁</button>
+    </div>
+
+    <div class="field-note-popover" id="fieldNotePopover"></div>
+
+    <button class="playground-toggle magnetic" id="playgroundToggle" type="button">
+      tiny mode
+      <span>✦</span>
+    </button>
+
+    <nav class="nav">
+      <a href="#home" class="logo">
+        <span class="logo-mark">w</span>
+        <span>wagiha mariam</span>
+      </a>
+
+      <div class="nav-links">
+        <a href="#home" class="active">home</a>
+        <a href="#about">about</a>
+        <a href="#constellation">orbit</a>
+        <a href="#projects">work</a>
+        <a href="#experience">experience</a>
+        <a href="#contact">contact</a>
+      </div>
+
+      <div class="nav-icons">
+        <a class="icon-btn" href="https://github.com/wagiham" target="_blank" aria-label="GitHub">
+          <i class="fab fa-github"></i>
+        </a>
+
+        <a class="icon-btn" href="https://linkedin.com/in/wagiha-m-0947181b4" target="_blank" aria-label="LinkedIn">
+          <i class="fab fa-linkedin"></i>
+        </a>
+      </div>
+    </nav>
+
+    <section id="home" class="hero">
+      <div class="hero-grid">
+        <div class="reveal">
+          <p class="hero-kicker">
+            <span class="status-dot"></span>
+            product design / creative tech / research
+          </p>
+
+          <h1>
+            hi, i'm <span>wagiha.</span>
+          </h1>
+
+          <div class="typing-wrap">
+            <span id="typing"></span>
+          </div>
+
+          <p class="hero-copy">
+            I design and build thoughtful digital experiences across UX, AI/ML,
+            data science, civic technology, and human-centered systems.
+          </p>
+
+          <div class="hero-buttons">
+            <a class="button primary magnetic" href="#projects">
+              view selected work
+              <i class="fas fa-arrow-down"></i>
+            </a>
+
+            <a class="button magnetic" href="mailto:wagiham@sas.upenn.edu">
+              get in touch
+              <i class="fas fa-paper-plane"></i>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-panel tilt-card reveal">
+          <div class="floating-note one">currently: designing interfaces that make complex systems easier to trust</div>
+          <div class="floating-note two">stack: Figma/FigJam, Framer, Python, HTML/CSS/JS, React, data tools</div>
+          <div class="floating-note three">some interests: design, HCI, software development</div>
+
+          <div class="profile-card">
+            <h2>interfaces with a little bit of weirdness.</h2>
+            <p>
+              I like projects where research, code, and storytelling meet:
+              tools that explain, maps that guide, systems that feel more humane.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="marquee">
+      <div class="marquee-track">
+        <span>UX research</span>
+        <span>product design</span>
+        <span>creative technology</span>
+        <span>machine learning</span>
+        <span>data visualization</span>
+        <span>civic tech</span>
+        <span>accessibility</span>
+        <span>front-end development</span>
+
+        <span>UX research</span>
+        <span>product design</span>
+        <span>creative technology</span>
+        <span>machine learning</span>
+        <span>data visualization</span>
+        <span>civic tech</span>
+        <span>accessibility</span>
+        <span>front-end development</span>
+      </div>
+    </div>
+
+    <section id="about" class="section">
+      <div class="section-header reveal">
+        <div>
+          <p class="eyebrow">01 / about</p>
+          <h2 class="section-title">a bit about me</h2>
+        </div>
+
+        <p class="section-note">
+          I’m interested in work that combines technical depth with visual clarity,
+          social impact, and strong interaction design.
+        </p>
+      </div>
+
+      <div class="about-grid">
+        <div class="portrait-card reveal tilt-card">
+          <img
+            src="images/profile.JPG"
+            alt="Wagiha Mariam profile"
+            class="profile-photo"
+          />
+        </div>
+
+        <div class="about-content reveal">
+          <p>
+            My name is <strong>Wagiha</strong> (wa-jee-ha). I'm an undergraduate
+            student at the University of Pennsylvania studying Cognitive Science
+            and CIS. I'm passionate about <strong>AI/ML applications</strong>,
+            <strong>UX design</strong>, and <strong>data science</strong>.
+          </p>
+
+          <p>
+            I aim to combine technical expertise with a creative mindset to solve
+            complex problems. My work spans machine learning research, software
+            development, product design, civic technology, and user experience design.
+          </p>
+
+          <div class="skill-cloud">
+            <span class="skill">Python</span>
+            <span class="skill">Java</span>
+            <span class="skill">C</span>
+            <span class="skill">Assembly</span>
+            <span class="skill">OCaml</span>
+            <span class="skill">React.js</span>
+            <span class="skill">HTML/CSS/JS</span>
+            <span class="skill">Figma</span>
+            <span class="skill">Framer</span>
+            <span class="skill">Pandas</span>
+            <span class="skill">Scikit-learn</span>
+            <span class="skill">CesiumJS</span>
+          </div>
+
+          <p>
+            I'm also interested in <strong>equitable policy and social justice</strong>,
+            and I’ve served on ASAM UAB, as an SEC Fellow, and on the exec boards
+            for Undergraduate Women in AI and WUDAC to support inclusion and amplify
+            underrepresented voices.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="constellation" class="section constellation-section">
+      <div class="section-header reveal">
+        <div>
+          <p class="eyebrow">02 / map of interests</p>
+          <h2 class="section-title">things i orbit</h2>
+        </div>
+
+        <p class="section-note">
+          A tiny interactive map of the questions, tools, and systems I keep returning to.
+          Hover each node to see what it connects to.
+        </p>
+      </div>
+
+      <div class="constellation-card reveal">
+        <svg class="constellation-lines" viewBox="0 0 1000 520" preserveAspectRatio="none">
+          <line class="const-line line-hci" x1="170" y1="120" x2="500" y2="250" />
+          <line class="const-line line-ai" x1="500" y1="250" x2="800" y2="120" />
+          <line class="const-line line-civic" x1="500" y1="250" x2="760" y2="400" />
+          <line class="const-line line-access" x1="170" y1="390" x2="500" y2="250" />
+          <line class="const-line line-creative" x1="300" y1="260" x2="800" y2="120" />
+          <line class="const-line line-research" x1="300" y1="260" x2="760" y2="400" />
+        </svg>
+
+        <button class="const-node node-hci" data-orbit="hci">
+          <span>HCI</span>
+          <small>interfaces + behavior</small>
+        </button>
+
+        <button class="const-node node-ai" data-orbit="ai">
+          <span>AI/ML</span>
+          <small>models + meaning</small>
+        </button>
+
+        <button class="const-node node-civic" data-orbit="civic">
+          <span>civic tech</span>
+          <small>systems for people</small>
+        </button>
+
+        <button class="const-node node-access" data-orbit="access">
+          <span>accessibility</span>
+          <small>reducing uncertainty</small>
+        </button>
+
+        <button class="const-node node-creative" data-orbit="creative">
+          <span>creative code</span>
+          <small>motion + interaction</small>
+        </button>
+
+        <button class="const-node node-research" data-orbit="research">
+          <span>research</span>
+          <small>questions before answers</small>
+        </button>
+
+        <div class="constellation-note" id="constellationNote">
+          Hover a node to see how my interests connect across projects.
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="section">
+      <div class="section-header reveal">
+        <div>
+          <p class="eyebrow">03 / selected work</p>
+          <h2 class="section-title">projects</h2>
+        </div>
+
+        <p class="section-note">
+          A mix of UX design, machine learning, civic technology, creative coding,
+          and systems-focused projects.
+        </p>
+      </div>
+
+      <div class="filter-row reveal">
+        <button class="filter-btn active" data-filter="all">all</button>
+        <button class="filter-btn" data-filter="design">design</button>
+        <button class="filter-btn" data-filter="ml">ai/ml</button>
+        <button class="filter-btn" data-filter="code">code</button>
+        <button class="filter-btn" data-filter="creative">creative tech</button>
+      </div>
+
+      <div class="project-grid">
+        <article class="project-card reveal tilt-card" data-category="ml code">
+          <div class="project-top">
+            <span class="project-tag">ai/ml + cv</span>
+            <h3>ASL Detector</h3>
+            <p>
+              Real-time ASL gesture recognition using OpenCV and deep learning,
+              designed around accessible computer vision interaction.
+            </p>
+            <div class="card-field-note">
+              field note: gesture recognition feels most interesting when it becomes access technology.
+            </div>
+          </div>
+
+          <div class="project-bottom">
+            <span>OpenCV / deep learning</span>
+            <a class="project-link" href="https://github.com/wagiham/asl-detector" target="_blank" aria-label="ASL Detector GitHub">
+              <i class="fab fa-github"></i>
+            </a>
+          </div>
+        </article>
+
+        <article class="project-card reveal tilt-card" data-category="creative code">
+          <div class="project-top">
+            <span class="project-tag">creative tech</span>
+            <h3>Live Satellite Tracker</h3>
+            <p>
+              A real-time 3D satellite visualization tool built with CesiumJS and
+              satellite.js. Tracks live orbital positions, metadata, search,
+              labels, and TLE inspection.
+            </p>
+            <div class="card-field-note">
+              field note: my favorite part was making invisible orbital systems feel inspectable.
+            </div>
+          </div>
+
+          <div class="project-bottom">
+            <span>CesiumJS / satellite.js</span>
+            <a class="project-link" href="https://github.com/wagiham/satellite-tracker" target="_blank" aria-label="Satellite Tracker GitHub">
+              <i class="fab fa-github"></i>
+            </a>
+          </div>
+        </article>
+
+        <article class="project-card reveal tilt-card" data-category="code">
+          <div class="project-top">
+            <span class="project-tag">systems</span>
+            <h3>J Compiler</h3>
+            <p>
+              J- compiler translating C code into optimized RISC-V assembly,
+              focused on low-level systems, parsing, and code generation.
+            </p>
+            <div class="card-field-note">
+              field note: low-level systems made me think differently about abstraction.
+            </div>
+          </div>
+
+          <div class="project-bottom">
+            <span>C / RISC-V</span>
+            <a class="project-link" href="https://github.com/wagiham/riscv-j-compiler" target="_blank" aria-label="J Compiler GitHub">
+              <i class="fab fa-github"></i>
+            </a>
+          </div>
+        </article>
+
+        <article class="project-card reveal tilt-card" data-category="design">
+          <div class="project-top">
+            <span class="project-tag">ux + civic tech</span>
+            <h3>Free Our Vote Website</h3>
+            <p>
+              Redesigned a nonprofit website using Figma and Framer. Created
+              wireframes, prototypes, content structure, and a responsive UI.
+            </p>
+            <div class="card-field-note">
+              field note: nonprofit design is often about trust, clarity, and reducing friction.
+            </div>
+          </div>
+
+          <div class="project-bottom">
+            <span>Figma / Framer</span>
+            <a class="project-link" href="https://www.freeourvote.org" target="_blank" aria-label="Free Our Vote website">
+              <i class="fas fa-arrow-up-right-from-square"></i>
+            </a>
+          </div>
+        </article>
+
+        <article class="project-card reveal tilt-card" data-category="ml code">
+          <div class="project-top">
+            <span class="project-tag">data science</span>
+            <h3>Stock Market Predictor</h3>
+            <p>
+              Built a predictive model for stock market trends using historical
+              market data and Python libraries for analysis and modeling.
+            </p>
+            <div class="card-field-note">
+              field note: prediction is never just prediction — it is also communication.
+            </div>
+          </div>
+
+          <div class="project-bottom">
+            <span>Python / ML</span>
+            <a class="project-link" href="https://github.com/wagiham/Stock_Market_Predictor.ipynb" target="_blank" aria-label="Stock Market Predictor GitHub">
+              <i class="fab fa-github"></i>
+            </a>
+          </div>
+        </article>
+
+        <article class="project-card reveal tilt-card" data-category="creative code">
+          <div class="project-top">
+            <span class="project-tag">three.js</span>
+            <h3>Particle Galaxy Simulation</h3>
+            <p>
+              GPU-accelerated Three.js simulation with dynamic galaxy, nebula,
+              and black hole modes using custom shaders and interactive controls.
+            </p>
+            <div class="card-field-note">
+              field note: this was my little playground for motion, shaders, and cosmic weirdness.
+            </div>
+          </div>
+
+          <div class="project-bottom">
+            <span>Three.js / shaders</span>
+            <a class="project-link" href="https://github.com/wagiham/threejs-cosmic-modes.git" target="_blank" aria-label="Particle Galaxy GitHub">
+              <i class="fab fa-github"></i>
+            </a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="experience" class="section">
+      <div class="section-header reveal">
+        <div>
+          <p class="eyebrow">04 / experience</p>
+          <h2 class="section-title">experience</h2>
+        </div>
+
+        <p class="section-note">
+          Research, design, and technical roles across NLP, machine learning,
+          civic tech, and applied AI.
+        </p>
+      </div>
+
+      <div class="timeline">
+        <div class="timeline-item reveal">
+          <div class="timeline-dot">1</div>
+
+          <div class="timeline-card">
+            <h3>Undergraduate Research Assistant</h3>
+
+            <div class="timeline-meta">
+              <span class="pill">Cognitive Modeling + NLP</span>
+              <span class="pill">Jan 2025 – Now</span>
+            </div>
+
+            <p>
+              Working on LLM-based risk analysis and decision-making research
+              using Reddit advice data, Python, Pandas, Scikit-learn, NLP tooling,
+              regex, and Git.
+            </p>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal">
+          <div class="timeline-dot">2</div>
+
+          <div class="timeline-card">
+            <h3>Machine Learning Research Assistant</h3>
+
+            <div class="timeline-meta">
+              <span class="pill">PDRI Dev Lab</span>
+              <span class="pill">Sep 2024 – Mar 2025</span>
+            </div>
+
+            <p>
+              Worked with Python, satellite imagery analysis, Google Earth Engine,
+              Scikit-learn, data cleaning, Jupyter, and Git.
+            </p>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal">
+          <div class="timeline-dot">3</div>
+
+          <div class="timeline-card">
+            <h3>Software Designer</h3>
+
+            <div class="timeline-meta">
+              <span class="pill">Free Our Vote</span>
+              <span class="pill">May 2024 – Aug 2024</span>
+            </div>
+
+            <p>
+              Designed and prototyped nonprofit website experiences using Figma,
+              Framer, HTML, CSS, and JavaScript, with user research, A/B testing,
+              wireframing, prototyping, and competitor analysis.
+            </p>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal">
+          <div class="timeline-dot">4</div>
+
+          <div class="timeline-card">
+            <h3>AI/ML Fellow</h3>
+
+            <div class="timeline-meta">
+              <span class="pill">Break Through Tech</span>
+              <span class="pill">June 2023 – Dec 2023</span>
+            </div>
+
+            <p>
+              Built applied machine learning projects using Python, NumPy, Pandas,
+              Scikit-learn, Matplotlib, Keras, Git/GitHub, NLP, neural networks,
+              model evaluation, and classic ML algorithms.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <div class="contact-card reveal">
+        <div>
+          <h2>let’s make something thoughtful.</h2>
+
+          <p>
+            I’m open to product design, creative technology, UX research,
+            front-end, AI/ML, and civic tech opportunities.
+          </p>
+
+          <div class="hero-buttons" style="justify-content: center;">
+            <a class="button primary magnetic" href="mailto:wagiham@sas.upenn.edu">
+              email me
+              <i class="fas fa-paper-plane"></i>
+            </a>
+
+            <a class="button magnetic" href="https://github.com/wagiham" target="_blank">
+              github
+              <i class="fab fa-github"></i>
+            </a>
+
+            <a class="button magnetic" href="https://linkedin.com/in/wagiha-m-0947181b4" target="_blank">
+              linkedin
+              <i class="fab fa-linkedin"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <p>© 2026 Wagiha Mariam. All rights reserved.</p>
+      <p>designed + coded with care</p>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
